@@ -12,7 +12,7 @@ public class CorreoService {
 
     private final JavaMailSender mailSender;
 
-    @Value("${spring.mail.username}")
+    @Value("${MAIL_FROM:${spring.mail.username}}")
     private String correoRemitente;
 
     @Value("${app.contacto.destinatario:yachani.soporte@gmail.com}")
